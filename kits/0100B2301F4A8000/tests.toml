@@ -20,5 +20,6 @@ kit_version = "1.0.1"
 app_version = "0.2.3"
 status = "playable"
 minutes = 20
+log = "https://github.com/user-attachments/files/37021260/0100B2301F4A8000-20261230-091533.log"
 tested_on = "2026-12-30"
 notes = "Episode 1 finished and Episode 2 begun, with timeline switches: a 70-minute session with cutscenes, at a steady 30 fps, 1x resolution and no frame generation. The minutes of play are a low estimate. Loading a new area stops the picture for 2 to 5 seconds."
