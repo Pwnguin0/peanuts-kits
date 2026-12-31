@@ -12,6 +12,10 @@ The game was built on the phone from the base and update NSPs.
 
 Without `core_preempt lock` the game crashed once as the first video with sound started: SIGSEGV at `main+0x24c7050`, thread `Movie-DecoderThread`. The movie player looks up a sample time in a table (`main+0x24c6f60`) and got an index far outside it. No lock is visible in that function, and the extractor and decoder threads are both pinned to core 0, so on the console they never run at the same moment. With the key, five starts of a new game in a row had no crash.
 
+## Seen in the log
+
+One `[RED]` line for virtual pool aliasing, and a brief spike of audio underruns near callbacks 530000 to 534000. No problems were noticed while playing.
+
 ## Not checked
 
 Other devices and drivers, and the rest of the game.
