@@ -9,6 +9,7 @@ kit_version = "0.1.1"
 app_version = "0.3.0.7-core.1.7"
 status = "playable"
 minutes = 20
+log = "https://github.com/user-attachments/files/37066154/runtime-log-01000BD00CE64000-20261231-152544-3a0c325513a24e1ca7b64e2c30aee2b3.zip"
 by = "pwnguino"
 tested_on = "2026-12-31"
 notes = "One session of 30 minutes, at least 20 of them in control by the player's estimate, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash and no fault seen. Test kit 0.1.1 has the same settings and shaders as 1.0.0."
