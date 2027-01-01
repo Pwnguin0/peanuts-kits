@@ -5,7 +5,7 @@ Update 0.4 (v131072) over the base game, SDK 8.2.0, NVN. Modules `main`, `subsdk
 
 ## App requirement
 
-**Needs an app that reads version 3 Unreal paks.** All 40 paks are version 3. The Rust reader of `core-v2` reads them (`crates/archives/src/uepak.rs`; played with the test release `core-0.1.7`). The Python reader of 0.2.3 (`packer/uepak.py`) starts at version 4, so a build there finds no shaders. No feature name for this exists yet in the app's `FEATURES` or in `catalog/features.tsv`; until one does, `kit.toml` cannot name it.
+**Needs an app that reads version 3 Unreal paks.** All 40 paks are version 3. The Rust reader of `core-v2` reads them (`crates/archives/src/uepak.rs`; played with the test release `core-0.1.7`). The Python reader of 0.2.3 (`packer/uepak.py`) starts at version 4, so a build there finds no shaders. `kit.toml` names the feature, `archives.ue-pak-v3`, with `min_app = "0.3.0"`.
 
 ## Status
 
